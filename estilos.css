@@ -16,3 +16,7 @@ nav button.active{background:#173d2b;border-color:#4ade80;color:#86efac}section 
 @media(max-width:1100px){#content>section:first-child .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){#nav{overflow-x:auto;align-items:center}#nav button{width:auto;white-space:nowrap}#content .grid{grid-template-columns:repeat(2,minmax(0,1fr))}#content .metric{font-size:clamp(12px,8cqi,22px)}}
 @media(max-width:420px){#content .grid,#content>section:first-child .grid{grid-template-columns:1fr}}
+/* Tablero y navegación */
+#nav{max-height:calc(100dvh - 110px);padding-bottom:20px;scrollbar-width:thin;scrollbar-color:#40536a transparent}
+#content section section{margin-top:16px;margin-bottom:0}#content details .scroll{max-width:100%}#content .metric{font-size:clamp(12px,7cqi,26px)}
+@media(max-width:760px){#nav{max-height:none;padding-bottom:8px}#content section section{padding:12px}#content .metric{font-size:clamp(12px,7cqi,22px)}}
