@@ -30,3 +30,5 @@ nav button.active{background:#173d2b;border-color:#4ade80;color:#86efac}section 
 #content pre { max-width:100%; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; }
 #content section { min-width:0; }
 @media(max-width:600px){#content form { grid-template-columns:1fr; } #content .scroll { max-width:100%; overflow-x:auto; }}
+/* Consolidación: formularios plegables y lectura de datos. */
+#content details { margin-block: .65rem; } #content details > summary { cursor:pointer; } #content button { overflow-wrap:anywhere; } #content pre { white-space:pre-wrap; overflow-wrap:anywhere; } #content td { overflow-wrap:anywhere; } #content button:not(.primary) { margin: .25rem .25rem .25rem 0; } @media(max-width:640px){#content .scroll{overflow-x:auto} #content table{min-width:560px} #content input,#content select,#content textarea{max-width:100%}}
